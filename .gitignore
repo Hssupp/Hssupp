@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+secrets/
+wallets/
+__pycache__/
+.venv/
+node_modules/
+.source-scan/
