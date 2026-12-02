@@ -11,6 +11,14 @@ Programmatic investigation of cross-chain transaction activity using recovered a
 
 `Bitcoin` · `Solana` · `Ethereum` · `RPC` · `Transaction Analysis` · `Blockchain Forensics`
 
+### [SplitFit — Database-Backed Settlement App](https://github.com/Hssupp/SplitFit)
+
+Built and deployed a multi-user expense-settlement web app with separate host and participant workflows. Implemented Supabase-backed meeting and participant data, realtime response updates, attendance/drinking/item-based settlement calculations, and a Vercel production deployment—covering the path from application logic and database integration to a working release.
+
+[View Code](https://github.com/Hssupp/SplitFit)
+
+`React` · `TypeScript` · `Supabase` · `PostgreSQL Realtime` · `Zustand` · `Vercel`
+
 ## Areas of Interest
 
 - Blockchain and cryptocurrency security
