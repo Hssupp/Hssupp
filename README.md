@@ -18,7 +18,3 @@ Programmatic investigation of cross-chain transaction activity using recovered a
 - Financial security, AML, transaction monitoring, and RegTech
 - AI security and production-oriented AI engineering
 - Security policy, regulation, and operational security controls
-
-## About This Portfolio
-
-The project pages prioritize inspectable code, source traces, provenance, and limitations. They do not include internship-company code, private data, secrets, wallet credentials, or copied upstream source trees.
