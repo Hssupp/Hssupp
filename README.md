@@ -1,8 +1,7 @@
 # Hyunseop Shin
 
-AI Cybersecurity undergraduate at Korea University (expected graduation: August 2028).
-
-I work at the intersection of security engineering, blockchain and financial systems, and AI. My approach is to trace how systems behave in practice—from source code and protocol logic to transaction data—then build small experiments or analysis scripts to test what I find.
+I’m a Cybersecurity student at Korea University interested in building reliable AI systems and understanding the security of complex systems, including blockchain and financial infrastructure.
+I enjoy working close to real systems—building AI pipelines, reading source code, tracing protocol behavior, analyzing data, and creating tools to understand how things actually work.
 
 ## Selected Technical Work
 
